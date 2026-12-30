@@ -1,5 +1,5 @@
 # ShotStack
-A Windows tool for managing image dumps after a photo shoot easier.
+A Windows tool that makes managing photo dumps after a shoot easier.
 
 ShotStack helps photographers organize images from multiple sources while keeping matching RAW and JPEG files together based on time.
 
